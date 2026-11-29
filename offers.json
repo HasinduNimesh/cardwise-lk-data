@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T18:19:22Z",
+  "generatedAt": "2026-11-29T10:46:39Z",
   "sources": [
     {
       "id": "hnb",
@@ -9,8 +9,8 @@
       "status": "ok",
       "offerCount": 967,
       "endedSkipped": 1,
-      "checkedAt": "2026-11-28T18:19:22Z",
-      "lastSuccessAt": "2026-11-28T18:19:22Z",
+      "checkedAt": "2026-11-29T10:46:39Z",
+      "lastSuccessAt": "2026-11-29T10:46:39Z",
       "error": null
     },
     {
@@ -18,10 +18,10 @@
       "name": "NDB Bank",
       "url": "https://www.ndbbank.com/cards/card-offers",
       "status": "ok",
-      "offerCount": 141,
+      "offerCount": 139,
       "endedSkipped": 1,
-      "checkedAt": "2026-11-28T18:19:22Z",
-      "lastSuccessAt": "2026-11-28T18:19:22Z",
+      "checkedAt": "2026-11-29T10:46:39Z",
+      "lastSuccessAt": "2026-11-29T10:46:39Z",
       "error": null
     },
     {
@@ -29,10 +29,10 @@
       "name": "Nations Trust Bank",
       "url": "https://nationstrust.com/promotions",
       "status": "ok",
-      "offerCount": 353,
+      "offerCount": 349,
       "endedSkipped": 2,
-      "checkedAt": "2026-11-28T18:19:22Z",
-      "lastSuccessAt": "2026-11-28T18:19:22Z",
+      "checkedAt": "2026-11-29T10:46:39Z",
+      "lastSuccessAt": "2026-11-29T10:46:39Z",
       "error": null
     },
     {
@@ -42,8 +42,8 @@
       "status": "ok",
       "offerCount": 32,
       "endedSkipped": 0,
-      "checkedAt": "2026-11-28T18:19:22Z",
-      "lastSuccessAt": "2026-11-28T18:19:22Z",
+      "checkedAt": "2026-11-29T10:46:39Z",
+      "lastSuccessAt": "2026-11-29T10:46:39Z",
       "error": null
     },
     {
@@ -53,8 +53,8 @@
       "status": "ok",
       "offerCount": 343,
       "endedSkipped": 26,
-      "checkedAt": "2026-11-28T18:19:22Z",
-      "lastSuccessAt": "2026-11-28T18:19:22Z",
+      "checkedAt": "2026-11-29T10:46:39Z",
+      "lastSuccessAt": "2026-11-29T10:46:39Z",
       "error": null
     },
     {
@@ -64,8 +64,8 @@
       "status": "ok",
       "offerCount": 135,
       "endedSkipped": 13,
-      "checkedAt": "2026-11-28T18:19:22Z",
-      "lastSuccessAt": "2026-11-28T18:19:22Z",
+      "checkedAt": "2026-11-29T10:46:39Z",
+      "lastSuccessAt": "2026-11-29T10:46:39Z",
       "error": null
     },
     {
@@ -75,8 +75,8 @@
       "status": "ok",
       "offerCount": 218,
       "endedSkipped": 0,
-      "checkedAt": "2026-11-28T18:19:22Z",
-      "lastSuccessAt": "2026-11-28T18:19:22Z",
+      "checkedAt": "2026-11-29T10:46:39Z",
+      "lastSuccessAt": "2026-11-29T10:46:39Z",
       "error": null
     },
     {
@@ -86,8 +86,8 @@
       "status": "ok",
       "offerCount": 292,
       "endedSkipped": 0,
-      "checkedAt": "2026-11-28T18:19:22Z",
-      "lastSuccessAt": "2026-11-28T18:19:22Z",
+      "checkedAt": "2026-11-29T10:46:39Z",
+      "lastSuccessAt": "2026-11-29T10:46:39Z",
       "error": null
     }
   ],
@@ -32725,27 +32725,6 @@
       "firstSeen": "2026-11-27"
     },
     {
-      "id": "ndb-aa8e1cef43",
-      "issuerId": "ndb",
-      "merchant": "Kandygs",
-      "headline": "15% Savings on Credit & Debit cards",
-      "category": "Other",
-      "sourceCategory": null,
-      "benefitType": "discount",
-      "discountPercent": 15.0,
-      "discountUpTo": false,
-      "credit": true,
-      "networks": [],
-      "cardScopeText": "Credit & Debit Cards",
-      "validFrom": null,
-      "validTo": null,
-      "validityText": null,
-      "validityConflict": false,
-      "sourceUrl": "https://www.ndbbank.com/cards/card-offers",
-      "detailUrl": "https://www.ndbbank.com/cards/card-offers/offer-details/230",
-      "firstSeen": "2026-11-19"
-    },
-    {
       "id": "ndb-b4ba7187f4",
       "issuerId": "ndb",
       "merchant": "Kelly Felder",
@@ -33058,27 +33037,6 @@
       "validityConflict": false,
       "sourceUrl": "https://www.ndbbank.com/cards/card-offers",
       "detailUrl": "https://www.ndbbank.com/cards/card-offers/offer-details/147",
-      "firstSeen": "2026-11-27"
-    },
-    {
-      "id": "ndb-065008a2f6",
-      "issuerId": "ndb",
-      "merchant": "Palliyaguruge Jewellers",
-      "headline": "Up to 25% Savings with Up to 36 months 0% installment plans",
-      "category": "Shopping",
-      "sourceCategory": null,
-      "benefitType": "discount",
-      "discountPercent": 25.0,
-      "discountUpTo": true,
-      "credit": true,
-      "networks": [],
-      "cardScopeText": "Credit Cards",
-      "validFrom": null,
-      "validTo": null,
-      "validityText": null,
-      "validityConflict": false,
-      "sourceUrl": "https://www.ndbbank.com/cards/card-offers",
-      "detailUrl": "https://www.ndbbank.com/cards/card-offers/offer-details/10634",
       "firstSeen": "2026-11-27"
     },
     {
@@ -36389,27 +36347,6 @@
       "firstSeen": "2026-11-19"
     },
     {
-      "id": "ntb-cca918ba14",
-      "issuerId": "ntb",
-      "merchant": "Envoy Mansion",
-      "headline": "15% savings",
-      "category": "Shopping",
-      "sourceCategory": "Clothing",
-      "benefitType": "discount",
-      "discountPercent": 15.0,
-      "discountUpTo": false,
-      "credit": null,
-      "networks": [],
-      "cardScopeText": null,
-      "validFrom": null,
-      "validTo": "2026-11-28",
-      "validityText": "Valid on 28 November 2026",
-      "validityConflict": false,
-      "sourceUrl": "https://nationstrust.com/promotions",
-      "detailUrl": "https://nationstrust.com/promotions/15-savings-47",
-      "firstSeen": "2026-11-25"
-    },
-    {
       "id": "ntb-e9d3a16fd8",
       "issuerId": "ntb",
       "merchant": "Era Beach Thalpe",
@@ -38006,27 +37943,6 @@
       "firstSeen": "2026-11-19"
     },
     {
-      "id": "ntb-0af4e9971f",
-      "issuerId": "ntb",
-      "merchant": "H Sports",
-      "headline": "15% savings",
-      "category": "Shopping",
-      "sourceCategory": "Clothing",
-      "benefitType": "discount",
-      "discountPercent": 15.0,
-      "discountUpTo": false,
-      "credit": null,
-      "networks": [],
-      "cardScopeText": null,
-      "validFrom": null,
-      "validTo": "2026-11-28",
-      "validityText": "Valid on 28 November 2026",
-      "validityConflict": false,
-      "sourceUrl": "https://nationstrust.com/promotions",
-      "detailUrl": "https://nationstrust.com/promotions/15-savings-45",
-      "firstSeen": "2026-11-25"
-    },
-    {
       "id": "ntb-c781ce1184",
       "issuerId": "ntb",
       "merchant": "Hafele",
@@ -38088,27 +38004,6 @@
       "sourceUrl": "https://nationstrust.com/promotions",
       "detailUrl": "https://nationstrust.com/promotions/20-savings-23",
       "firstSeen": "2026-11-19"
-    },
-    {
-      "id": "ntb-d578558729",
-      "issuerId": "ntb",
-      "merchant": "Hameedia",
-      "headline": "15% savings",
-      "category": "Shopping",
-      "sourceCategory": "Clothing",
-      "benefitType": "discount",
-      "discountPercent": 15.0,
-      "discountUpTo": false,
-      "credit": null,
-      "networks": [],
-      "cardScopeText": null,
-      "validFrom": null,
-      "validTo": "2026-11-28",
-      "validityText": "Valid on 28 November 2026",
-      "validityConflict": false,
-      "sourceUrl": "https://nationstrust.com/promotions",
-      "detailUrl": "https://nationstrust.com/promotions/15-savings-44",
-      "firstSeen": "2026-11-25"
     },
     {
       "id": "ntb-822b54e3fa",
@@ -40209,27 +40104,6 @@
       "sourceUrl": "https://nationstrust.com/promotions",
       "detailUrl": "https://nationstrust.com/promotions/15-savings-41",
       "firstSeen": "2026-11-19"
-    },
-    {
-      "id": "ntb-a87ba083a4",
-      "issuerId": "ntb",
-      "merchant": "Signature",
-      "headline": "15% savings",
-      "category": "Shopping",
-      "sourceCategory": "Clothing",
-      "benefitType": "discount",
-      "discountPercent": 15.0,
-      "discountUpTo": false,
-      "credit": null,
-      "networks": [],
-      "cardScopeText": null,
-      "validFrom": null,
-      "validTo": "2026-11-28",
-      "validityText": "Valid on 28 November 2026",
-      "validityConflict": false,
-      "sourceUrl": "https://nationstrust.com/promotions",
-      "detailUrl": "https://nationstrust.com/promotions/15-savings-46",
-      "firstSeen": "2026-11-25"
     },
     {
       "id": "ntb-2bb7c6c249",
