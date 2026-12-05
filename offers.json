@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T19:16:58Z",
+  "generatedAt": "2026-12-05T10:59:06Z",
   "sources": [
     {
       "id": "hnb",
@@ -9,8 +9,8 @@
       "status": "ok",
       "offerCount": 1092,
       "endedSkipped": 2,
-      "checkedAt": "2026-12-04T19:16:58Z",
-      "lastSuccessAt": "2026-12-04T19:16:58Z",
+      "checkedAt": "2026-12-05T10:59:06Z",
+      "lastSuccessAt": "2026-12-05T10:59:06Z",
       "error": null
     },
     {
@@ -20,8 +20,8 @@
       "status": "ok",
       "offerCount": 168,
       "endedSkipped": 1,
-      "checkedAt": "2026-12-04T19:16:58Z",
-      "lastSuccessAt": "2026-12-04T19:16:58Z",
+      "checkedAt": "2026-12-05T10:59:06Z",
+      "lastSuccessAt": "2026-12-05T10:59:06Z",
       "error": null
     },
     {
@@ -29,10 +29,10 @@
       "name": "Nations Trust Bank",
       "url": "https://nationstrust.com/promotions",
       "status": "ok",
-      "offerCount": 351,
-      "endedSkipped": 4,
-      "checkedAt": "2026-12-04T19:16:58Z",
-      "lastSuccessAt": "2026-12-04T19:16:58Z",
+      "offerCount": 352,
+      "endedSkipped": 3,
+      "checkedAt": "2026-12-05T10:59:06Z",
+      "lastSuccessAt": "2026-12-05T10:59:06Z",
       "error": null
     },
     {
@@ -42,8 +42,8 @@
       "status": "ok",
       "offerCount": 37,
       "endedSkipped": 0,
-      "checkedAt": "2026-12-04T19:16:58Z",
-      "lastSuccessAt": "2026-12-04T19:16:58Z",
+      "checkedAt": "2026-12-05T10:59:06Z",
+      "lastSuccessAt": "2026-12-05T10:59:06Z",
       "error": null
     },
     {
@@ -53,8 +53,8 @@
       "status": "ok",
       "offerCount": 284,
       "endedSkipped": 85,
-      "checkedAt": "2026-12-04T19:16:58Z",
-      "lastSuccessAt": "2026-12-04T19:16:58Z",
+      "checkedAt": "2026-12-05T10:59:06Z",
+      "lastSuccessAt": "2026-12-05T10:59:06Z",
       "error": null
     },
     {
@@ -64,8 +64,8 @@
       "status": "ok",
       "offerCount": 131,
       "endedSkipped": 8,
-      "checkedAt": "2026-12-04T19:16:58Z",
-      "lastSuccessAt": "2026-12-04T19:16:58Z",
+      "checkedAt": "2026-12-05T10:59:06Z",
+      "lastSuccessAt": "2026-12-05T10:59:06Z",
       "error": null
     },
     {
@@ -75,8 +75,8 @@
       "status": "ok",
       "offerCount": 233,
       "endedSkipped": 0,
-      "checkedAt": "2026-12-04T19:16:58Z",
-      "lastSuccessAt": "2026-12-04T19:16:58Z",
+      "checkedAt": "2026-12-05T10:59:06Z",
+      "lastSuccessAt": "2026-12-05T10:59:06Z",
       "error": null
     },
     {
@@ -86,8 +86,8 @@
       "status": "ok",
       "offerCount": 269,
       "endedSkipped": 0,
-      "checkedAt": "2026-12-04T19:16:58Z",
-      "lastSuccessAt": "2026-12-04T19:16:58Z",
+      "checkedAt": "2026-12-05T10:59:06Z",
+      "lastSuccessAt": "2026-12-05T10:59:06Z",
       "error": null
     }
   ],
@@ -42215,6 +42215,27 @@
       "validityConflict": false,
       "sourceUrl": "https://nationstrust.com/promotions",
       "detailUrl": "https://nationstrust.com/promotions/up-to-15-savings-17",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "ntb-4de797b680",
+      "issuerId": "ntb",
+      "merchant": "SINGER",
+      "headline": "Up to 60% Savings",
+      "category": "Shopping",
+      "sourceCategory": "Homecare & Electronics",
+      "benefitType": "discount",
+      "discountPercent": 60.0,
+      "discountUpTo": true,
+      "credit": null,
+      "networks": [],
+      "cardScopeText": null,
+      "validFrom": null,
+      "validTo": "2026-12-31",
+      "validityText": "Valid till 31 December 2026",
+      "validityConflict": false,
+      "sourceUrl": "https://nationstrust.com/promotions",
+      "detailUrl": "https://nationstrust.com/promotions/up-to-60-savings-3",
       "firstSeen": "2026-12-05"
     },
     {
