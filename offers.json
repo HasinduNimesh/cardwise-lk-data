@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T18:51:02Z",
+  "generatedAt": "2026-12-06T10:40:21Z",
   "sources": [
     {
       "id": "hnb",
@@ -8,9 +8,9 @@
       "url": "https://hnb.lk/personal/promotions/card-promotion/card-offers",
       "status": "ok",
       "offerCount": 1087,
-      "endedSkipped": 7,
-      "checkedAt": "2026-12-05T18:51:02Z",
-      "lastSuccessAt": "2026-12-05T18:51:02Z",
+      "endedSkipped": 2,
+      "checkedAt": "2026-12-06T10:40:21Z",
+      "lastSuccessAt": "2026-12-06T10:40:21Z",
       "error": null
     },
     {
@@ -20,8 +20,8 @@
       "status": "ok",
       "offerCount": 168,
       "endedSkipped": 1,
-      "checkedAt": "2026-12-05T18:51:02Z",
-      "lastSuccessAt": "2026-12-05T18:51:02Z",
+      "checkedAt": "2026-12-06T10:40:21Z",
+      "lastSuccessAt": "2026-12-06T10:40:21Z",
       "error": null
     },
     {
@@ -30,9 +30,9 @@
       "url": "https://nationstrust.com/promotions",
       "status": "ok",
       "offerCount": 349,
-      "endedSkipped": 6,
-      "checkedAt": "2026-12-05T18:51:02Z",
-      "lastSuccessAt": "2026-12-05T18:51:02Z",
+      "endedSkipped": 4,
+      "checkedAt": "2026-12-06T10:40:21Z",
+      "lastSuccessAt": "2026-12-06T10:40:21Z",
       "error": null
     },
     {
@@ -42,8 +42,8 @@
       "status": "ok",
       "offerCount": 37,
       "endedSkipped": 0,
-      "checkedAt": "2026-12-05T18:51:02Z",
-      "lastSuccessAt": "2026-12-05T18:51:02Z",
+      "checkedAt": "2026-12-06T10:40:21Z",
+      "lastSuccessAt": "2026-12-06T10:40:21Z",
       "error": null
     },
     {
@@ -53,8 +53,8 @@
       "status": "ok",
       "offerCount": 283,
       "endedSkipped": 86,
-      "checkedAt": "2026-12-05T18:51:02Z",
-      "lastSuccessAt": "2026-12-05T18:51:02Z",
+      "checkedAt": "2026-12-06T10:40:21Z",
+      "lastSuccessAt": "2026-12-06T10:40:21Z",
       "error": null
     },
     {
@@ -64,8 +64,8 @@
       "status": "ok",
       "offerCount": 131,
       "endedSkipped": 8,
-      "checkedAt": "2026-12-05T18:51:02Z",
-      "lastSuccessAt": "2026-12-05T18:51:02Z",
+      "checkedAt": "2026-12-06T10:40:21Z",
+      "lastSuccessAt": "2026-12-06T10:40:21Z",
       "error": null
     },
     {
@@ -75,8 +75,8 @@
       "status": "ok",
       "offerCount": 229,
       "endedSkipped": 0,
-      "checkedAt": "2026-12-05T18:51:02Z",
-      "lastSuccessAt": "2026-12-05T18:51:02Z",
+      "checkedAt": "2026-12-06T10:40:21Z",
+      "lastSuccessAt": "2026-12-06T10:40:21Z",
       "error": null
     },
     {
@@ -86,8 +86,8 @@
       "status": "ok",
       "offerCount": 267,
       "endedSkipped": 0,
-      "checkedAt": "2026-12-05T18:51:02Z",
-      "lastSuccessAt": "2026-12-05T18:51:02Z",
+      "checkedAt": "2026-12-06T10:40:21Z",
+      "lastSuccessAt": "2026-12-06T10:40:21Z",
       "error": null
     }
   ],
