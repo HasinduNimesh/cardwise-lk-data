@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T18:48:02Z",
+  "generatedAt": "2026-12-07T11:52:20Z",
   "sources": [
     {
       "id": "hnb",
       "name": "HNB",
       "url": "https://hnb.lk/personal/promotions/card-promotion/card-offers",
       "status": "ok",
-      "offerCount": 1071,
-      "endedSkipped": 18,
-      "checkedAt": "2026-12-06T18:48:02Z",
-      "lastSuccessAt": "2026-12-06T18:48:02Z",
+      "offerCount": 1076,
+      "endedSkipped": 2,
+      "checkedAt": "2026-12-07T11:52:20Z",
+      "lastSuccessAt": "2026-12-07T11:52:20Z",
       "error": null
     },
     {
@@ -20,8 +20,8 @@
       "status": "ok",
       "offerCount": 166,
       "endedSkipped": 1,
-      "checkedAt": "2026-12-06T18:48:02Z",
-      "lastSuccessAt": "2026-12-06T18:48:02Z",
+      "checkedAt": "2026-12-07T11:52:20Z",
+      "lastSuccessAt": "2026-12-07T11:52:20Z",
       "error": null
     },
     {
@@ -29,10 +29,10 @@
       "name": "Nations Trust Bank",
       "url": "https://nationstrust.com/promotions",
       "status": "ok",
-      "offerCount": 341,
-      "endedSkipped": 12,
-      "checkedAt": "2026-12-06T18:48:02Z",
-      "lastSuccessAt": "2026-12-06T18:48:02Z",
+      "offerCount": 343,
+      "endedSkipped": 4,
+      "checkedAt": "2026-12-07T11:52:20Z",
+      "lastSuccessAt": "2026-12-07T11:52:20Z",
       "error": null
     },
     {
@@ -42,8 +42,8 @@
       "status": "ok",
       "offerCount": 37,
       "endedSkipped": 0,
-      "checkedAt": "2026-12-06T18:48:02Z",
-      "lastSuccessAt": "2026-12-06T18:48:02Z",
+      "checkedAt": "2026-12-07T11:52:20Z",
+      "lastSuccessAt": "2026-12-07T11:52:20Z",
       "error": null
     },
     {
@@ -51,10 +51,10 @@
       "name": "LOLC Finance",
       "url": "https://www.lolcfinance.com/credit-card-offers/index.html",
       "status": "ok",
-      "offerCount": 279,
-      "endedSkipped": 90,
-      "checkedAt": "2026-12-06T18:48:02Z",
-      "lastSuccessAt": "2026-12-06T18:48:02Z",
+      "offerCount": 278,
+      "endedSkipped": 5,
+      "checkedAt": "2026-12-07T11:52:20Z",
+      "lastSuccessAt": "2026-12-07T11:52:20Z",
       "error": null
     },
     {
@@ -62,10 +62,10 @@
       "name": "DFCC Bank",
       "url": "https://www.dfcc.lk/cards/visa-offers",
       "status": "ok",
-      "offerCount": 131,
+      "offerCount": 143,
       "endedSkipped": 8,
-      "checkedAt": "2026-12-06T18:48:02Z",
-      "lastSuccessAt": "2026-12-06T18:48:02Z",
+      "checkedAt": "2026-12-07T11:52:20Z",
+      "lastSuccessAt": "2026-12-07T11:52:20Z",
       "error": null
     },
     {
@@ -75,8 +75,8 @@
       "status": "ok",
       "offerCount": 229,
       "endedSkipped": 0,
-      "checkedAt": "2026-12-06T18:48:02Z",
-      "lastSuccessAt": "2026-12-06T18:48:02Z",
+      "checkedAt": "2026-12-07T11:52:20Z",
+      "lastSuccessAt": "2026-12-07T11:52:20Z",
       "error": null
     },
     {
@@ -84,10 +84,10 @@
       "name": "People’s Bank",
       "url": "https://www.peoplesbank.lk/promotion-category/restaurants/?cardType=credit_card",
       "status": "ok",
-      "offerCount": 258,
+      "offerCount": 259,
       "endedSkipped": 0,
-      "checkedAt": "2026-12-06T18:48:02Z",
-      "lastSuccessAt": "2026-12-06T18:48:02Z",
+      "checkedAt": "2026-12-07T11:52:20Z",
+      "lastSuccessAt": "2026-12-07T11:52:20Z",
       "error": null
     }
   ],
@@ -962,6 +962,75 @@
       "firstSeen": "2026-11-19"
     },
     {
+      "id": "dfcc-664be900e0",
+      "issuerId": "dfcc",
+      "merchant": "AAvya cove",
+      "headline": "30% Savings on rates at Aavya Cove Villas with DFCC Mastercard Credit Card.",
+      "category": "Travel",
+      "sourceCategory": null,
+      "benefitType": "discount",
+      "discountPercent": 30.0,
+      "discountUpTo": false,
+      "credit": true,
+      "networks": [
+        "Mastercard"
+      ],
+      "cardScopeText": "Master",
+      "validFrom": null,
+      "validTo": "2026-12-20",
+      "validityText": "Valid till 20th December 2026",
+      "validityConflict": false,
+      "sourceUrl": "https://www.dfcc.lk/cards/mastercard-offers",
+      "detailUrl": "https://www.dfcc.lk/cards/cards-promotions/aavya-cove-balapitiya-2",
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "id": "dfcc-01cd6a1f8f",
+      "issuerId": "dfcc",
+      "merchant": "Adya tea bango",
+      "headline": "30% Savings on rates at Aadya Tea Bungalows with DFCC Mastercard Credit Card.",
+      "category": "Travel",
+      "sourceCategory": null,
+      "benefitType": "discount",
+      "discountPercent": 30.0,
+      "discountUpTo": false,
+      "credit": true,
+      "networks": [
+        "Mastercard"
+      ],
+      "cardScopeText": "Master",
+      "validFrom": null,
+      "validTo": "2026-12-20",
+      "validityText": "Valid till 20th December 2026",
+      "validityConflict": false,
+      "sourceUrl": "https://www.dfcc.lk/cards/mastercard-offers",
+      "detailUrl": "https://www.dfcc.lk/cards/cards-promotions/aadya-tea-bungalows",
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "id": "dfcc-c0e003a284",
+      "issuerId": "dfcc",
+      "merchant": "Alaankara jewellery",
+      "headline": "30% Savings on tag price at Alankara Jewellery with DFCC Mastercard Credit Card.",
+      "category": "Shopping",
+      "sourceCategory": null,
+      "benefitType": "discount",
+      "discountPercent": 30.0,
+      "discountUpTo": false,
+      "credit": true,
+      "networks": [
+        "Mastercard"
+      ],
+      "cardScopeText": "Master",
+      "validFrom": "2026-11-20",
+      "validTo": "2026-12-31",
+      "validityText": "Valid from 20th November to 31st December 2026",
+      "validityConflict": false,
+      "sourceUrl": "https://www.dfcc.lk/cards/mastercard-offers",
+      "detailUrl": "https://www.dfcc.lk/cards/cards-promotions/alankara-jewellery-2",
+      "firstSeen": "2026-12-07"
+    },
+    {
       "id": "dfcc-bf23c722ee",
       "issuerId": "dfcc",
       "merchant": "Amante",
@@ -1100,6 +1169,29 @@
       "firstSeen": "2026-11-19"
     },
     {
+      "id": "dfcc-81521707c9",
+      "issuerId": "dfcc",
+      "merchant": "Arunya nature resort",
+      "headline": "30% Savings on rates at Aarunya Nature Resort with DFCC Mastercard Credit Card.",
+      "category": "Travel",
+      "sourceCategory": null,
+      "benefitType": "discount",
+      "discountPercent": 30.0,
+      "discountUpTo": false,
+      "credit": true,
+      "networks": [
+        "Mastercard"
+      ],
+      "cardScopeText": "Master",
+      "validFrom": null,
+      "validTo": "2026-12-20",
+      "validityText": "Valid till 20th December 2026",
+      "validityConflict": false,
+      "sourceUrl": "https://www.dfcc.lk/cards/mastercard-offers",
+      "detailUrl": "https://www.dfcc.lk/cards/cards-promotions/aarunya-nature-resort-kandy",
+      "firstSeen": "2026-12-07"
+    },
+    {
       "id": "dfcc-3e24a03716",
       "issuerId": "dfcc",
       "merchant": "Ascott Star Rewards",
@@ -1192,6 +1284,29 @@
       "firstSeen": "2026-11-19"
     },
     {
+      "id": "dfcc-e35eb67649",
+      "issuerId": "dfcc",
+      "merchant": "Baskin robbins",
+      "headline": "15% Savings for bills above Rs. 1,500/- at Baskin Robbins with DFCC Mastercard Credit Card.",
+      "category": "Other",
+      "sourceCategory": null,
+      "benefitType": "discount",
+      "discountPercent": 15.0,
+      "discountUpTo": false,
+      "credit": true,
+      "networks": [
+        "Mastercard"
+      ],
+      "cardScopeText": "Master",
+      "validFrom": "2026-11-20",
+      "validTo": "2026-12-31",
+      "validityText": "Valid from 20th November to 31st December 2026",
+      "validityConflict": false,
+      "sourceUrl": "https://www.dfcc.lk/cards/mastercard-offers",
+      "detailUrl": "https://www.dfcc.lk/cards/cards-promotions/baskin-robbins-3",
+      "firstSeen": "2026-12-07"
+    },
+    {
       "id": "dfcc-f922576a49",
       "issuerId": "dfcc",
       "merchant": "Bolan 2",
@@ -1236,6 +1351,29 @@
       "sourceUrl": "https://www.dfcc.lk/cards/visa-offers",
       "detailUrl": "https://www.dfcc.lk/cards/cards-promotions/bommu-rooftop-radisson-hotel-kandy",
       "firstSeen": "2026-11-19"
+    },
+    {
+      "id": "dfcc-f5636dfea3",
+      "issuerId": "dfcc",
+      "merchant": "Burger king",
+      "headline": "15% Savings for bills above Rs. 3,000/- at Burger King with DFCC Mastercard Credit Card.",
+      "category": "Dining",
+      "sourceCategory": null,
+      "benefitType": "discount",
+      "discountPercent": 15.0,
+      "discountUpTo": false,
+      "credit": true,
+      "networks": [
+        "Mastercard"
+      ],
+      "cardScopeText": "Master",
+      "validFrom": "2026-11-20",
+      "validTo": "2026-12-31",
+      "validityText": "Valid from 20th November to 31st December 2026",
+      "validityConflict": false,
+      "sourceUrl": "https://www.dfcc.lk/cards/mastercard-offers",
+      "detailUrl": "https://www.dfcc.lk/cards/cards-promotions/burger-king-4",
+      "firstSeen": "2026-12-07"
     },
     {
       "id": "dfcc-b6e194c565",
@@ -1560,6 +1698,29 @@
       "firstSeen": "2026-11-19"
     },
     {
+      "id": "dfcc-801e8e7bf1",
+      "issuerId": "dfcc",
+      "merchant": "Crab of ministry",
+      "headline": "20% Savings on dine-in food at Ministry of Crab with DFCC Mastercard Credit Card.",
+      "category": "Dining",
+      "sourceCategory": null,
+      "benefitType": "discount",
+      "discountPercent": 20.0,
+      "discountUpTo": false,
+      "credit": true,
+      "networks": [
+        "Mastercard"
+      ],
+      "cardScopeText": "Master",
+      "validFrom": "2026-12-14",
+      "validTo": "2026-12-24",
+      "validityText": "Valid from 14th to 24th December 2026",
+      "validityConflict": false,
+      "sourceUrl": "https://www.dfcc.lk/cards/mastercard-offers",
+      "detailUrl": "https://www.dfcc.lk/cards/cards-promotions/ministry-of-crab",
+      "firstSeen": "2026-12-07"
+    },
+    {
       "id": "dfcc-98afa95aef",
       "issuerId": "dfcc",
       "merchant": "Crawfurd Hospital",
@@ -1581,6 +1742,29 @@
       "sourceUrl": "https://www.dfcc.lk/cards/visa-offers",
       "detailUrl": "https://www.dfcc.lk/cards/cards-promotions/crawfurd-hospital-singapore",
       "firstSeen": "2026-11-19"
+    },
+    {
+      "id": "dfcc-f152a98439",
+      "issuerId": "dfcc",
+      "merchant": "Crystal jade",
+      "headline": "15% Savings for bills above Rs. 20,000/- at Crystal Jade with DFCC Mastercard Credit Card.",
+      "category": "Other",
+      "sourceCategory": null,
+      "benefitType": "discount",
+      "discountPercent": 15.0,
+      "discountUpTo": false,
+      "credit": true,
+      "networks": [
+        "Mastercard"
+      ],
+      "cardScopeText": "Master",
+      "validFrom": "2026-11-20",
+      "validTo": "2026-12-31",
+      "validityText": "Valid from 20th November to 31st December 2026",
+      "validityConflict": false,
+      "sourceUrl": "https://www.dfcc.lk/cards/mastercard-offers",
+      "detailUrl": "https://www.dfcc.lk/cards/cards-promotions/crystal-jade-2746",
+      "firstSeen": "2026-12-07"
     },
     {
       "id": "dfcc-2c5c979184",
@@ -1627,6 +1811,29 @@
       "sourceUrl": "https://www.dfcc.lk/cards/visa-offers",
       "detailUrl": "https://www.dfcc.lk/cards/cards-promotions/damansara-specialist-hospital",
       "firstSeen": "2026-11-19"
+    },
+    {
+      "id": "dfcc-61aa55ce6a",
+      "issuerId": "dfcc",
+      "merchant": "Delifrance",
+      "headline": "15% Savings for bills above Rs. 2,500/- at Delifrance with DFCC Mastercard Credit Card.",
+      "category": "Other",
+      "sourceCategory": null,
+      "benefitType": "discount",
+      "discountPercent": 15.0,
+      "discountUpTo": false,
+      "credit": true,
+      "networks": [
+        "Mastercard"
+      ],
+      "cardScopeText": "Master",
+      "validFrom": "2026-11-20",
+      "validTo": "2026-12-31",
+      "validityText": "Valid from 20th November to 31st December 2026",
+      "validityConflict": false,
+      "sourceUrl": "https://www.dfcc.lk/cards/mastercard-offers",
+      "detailUrl": "https://www.dfcc.lk/cards/cards-promotions/delifrance-3",
+      "firstSeen": "2026-12-07"
     },
     {
       "id": "dfcc-766a3feda4",
@@ -2342,6 +2549,29 @@
       "firstSeen": "2026-11-19"
     },
     {
+      "id": "dfcc-51ec458b45",
+      "issuerId": "dfcc",
+      "merchant": "Lifestyle bc",
+      "headline": "10% Savings on hair, beauty and nail services for bills above Rs. 10.000/- at BC Lifestyle Studio with DFCC Mastercard Credit Card.",
+      "category": "Health & Wellness",
+      "sourceCategory": null,
+      "benefitType": "discount",
+      "discountPercent": 10.0,
+      "discountUpTo": false,
+      "credit": true,
+      "networks": [
+        "Mastercard"
+      ],
+      "cardScopeText": "Master",
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "validityText": "Valid from 25th to 31st December 2026",
+      "validityConflict": false,
+      "sourceUrl": "https://www.dfcc.lk/cards/mastercard-offers",
+      "detailUrl": "https://www.dfcc.lk/cards/cards-promotions/bc-lifestyle-studio",
+      "firstSeen": "2026-12-07"
+    },
+    {
       "id": "dfcc-8d25afdc6c",
       "issuerId": "dfcc",
       "merchant": "London House of Coffee",
@@ -2572,6 +2802,29 @@
       "firstSeen": "2026-11-19"
     },
     {
+      "id": "dfcc-638327033c",
+      "issuerId": "dfcc",
+      "merchant": "Noeliness",
+      "headline": "20% Savings on any wellness services at Noeline's Wellness with DFCC Mastercard Credit Card.",
+      "category": "Health & Wellness",
+      "sourceCategory": null,
+      "benefitType": "discount",
+      "discountPercent": 20.0,
+      "discountUpTo": false,
+      "credit": true,
+      "networks": [
+        "Mastercard"
+      ],
+      "cardScopeText": "Master",
+      "validFrom": "2026-11-20",
+      "validTo": "2027-01-15",
+      "validityText": "Valid from 20th November 2026 to 15th January 2027",
+      "validityConflict": false,
+      "sourceUrl": "https://www.dfcc.lk/cards/mastercard-offers",
+      "detailUrl": "https://www.dfcc.lk/cards/cards-promotions/noelines-wellness",
+      "firstSeen": "2026-12-07"
+    },
+    {
       "id": "dfcc-2adb1c945b",
       "issuerId": "dfcc",
       "merchant": "Novotel",
@@ -2777,6 +3030,29 @@
       "sourceUrl": "https://www.dfcc.lk/cards/mastercard-offers",
       "detailUrl": "https://www.dfcc.lk/cards/cards-promotions/pokirissa-restaurant-club-waskaduwa-beach-resort-and-spa",
       "firstSeen": "2026-11-19"
+    },
+    {
+      "id": "dfcc-df09505ec4",
+      "issuerId": "dfcc",
+      "merchant": "Popeyes",
+      "headline": "15% Savings for bills above Rs. 3,000/- at POPEYES with DFCC Mastercard Credit Card.",
+      "category": "Other",
+      "sourceCategory": null,
+      "benefitType": "discount",
+      "discountPercent": 15.0,
+      "discountUpTo": false,
+      "credit": true,
+      "networks": [
+        "Mastercard"
+      ],
+      "cardScopeText": "Master",
+      "validFrom": "2026-11-20",
+      "validTo": "2026-12-31",
+      "validityText": "Valid from 20th November to 31st December 2026",
+      "validityConflict": false,
+      "sourceUrl": "https://www.dfcc.lk/cards/mastercard-offers",
+      "detailUrl": "https://www.dfcc.lk/cards/cards-promotions/popeyes-3",
+      "firstSeen": "2026-12-07"
     },
     {
       "id": "dfcc-ffc1bb35ed",
@@ -5017,6 +5293,27 @@
       "firstSeen": "2026-11-19"
     },
     {
+      "id": "hnb-0526ef48e0",
+      "issuerId": "hnb",
+      "merchant": "ANANTARA KALUTARA RESORT",
+      "headline": "Special discount (from rack rates) on Half Board basis",
+      "category": "Travel",
+      "sourceCategory": null,
+      "benefitType": "other",
+      "discountPercent": null,
+      "discountUpTo": false,
+      "credit": true,
+      "networks": [],
+      "cardScopeText": null,
+      "validFrom": null,
+      "validTo": "2026-12-18",
+      "validityText": "Valid On 2026-12-07 to 2026-12-18",
+      "validityConflict": false,
+      "sourceUrl": "https://hnb.lk/personal/promotions/card-promotion/card-offers",
+      "detailUrl": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
       "id": "hnb-50a022a513",
       "issuerId": "hnb",
       "merchant": "ANANTARA KALUTARA RESORT",
@@ -5939,6 +6236,27 @@
       "sourceUrl": "https://hnb.lk/personal/promotions/card-promotion/card-offers",
       "detailUrl": null,
       "firstSeen": "2026-11-19"
+    },
+    {
+      "id": "hnb-3daf936b41",
+      "issuerId": "hnb",
+      "merchant": "Avani Kalutara Resort",
+      "headline": "Special discount on HB Basis at Avani Kalutara Resort",
+      "category": "Travel",
+      "sourceCategory": null,
+      "benefitType": "other",
+      "discountPercent": null,
+      "discountUpTo": false,
+      "credit": true,
+      "networks": [],
+      "cardScopeText": null,
+      "validFrom": null,
+      "validTo": "2026-12-18",
+      "validityText": "Valid On 2026-12-07 to 2026-12-18",
+      "validityConflict": false,
+      "sourceUrl": "https://hnb.lk/personal/promotions/card-promotion/card-offers",
+      "detailUrl": null,
+      "firstSeen": "2026-12-07"
     },
     {
       "id": "hnb-403c6155cd",
@@ -12661,48 +12979,6 @@
       "firstSeen": "2026-11-19"
     },
     {
-      "id": "hnb-b40876d899",
-      "issuerId": "hnb",
-      "merchant": "HNB Credit Cards New",
-      "headline": "Up to 65% off at Kumarans Clothing",
-      "category": "Shopping",
-      "sourceCategory": null,
-      "benefitType": "discount",
-      "discountPercent": 65.0,
-      "discountUpTo": true,
-      "credit": true,
-      "networks": [],
-      "cardScopeText": null,
-      "validFrom": "2026-12-20",
-      "validTo": "2026-12-31",
-      "validityText": "Valid from 2026-12-20 to 2026-12-31",
-      "validityConflict": false,
-      "sourceUrl": "https://hnb.lk/personal/promotions/card-promotion/card-offers",
-      "detailUrl": null,
-      "firstSeen": "2026-12-05"
-    },
-    {
-      "id": "hnb-b45798042c",
-      "issuerId": "hnb",
-      "merchant": "HNB Credit Cards New",
-      "headline": "25% off at Thirteen Thirtyone",
-      "category": "Other",
-      "sourceCategory": null,
-      "benefitType": "discount",
-      "discountPercent": 25.0,
-      "discountUpTo": false,
-      "credit": true,
-      "networks": [],
-      "cardScopeText": null,
-      "validFrom": "2026-12-26",
-      "validTo": "2026-12-29",
-      "validityText": "Valid from 2026-12-26 to 2026-12-29",
-      "validityConflict": false,
-      "sourceUrl": "https://hnb.lk/personal/promotions/card-promotion/card-offers",
-      "detailUrl": null,
-      "firstSeen": "2026-12-05"
-    },
-    {
       "id": "hnb-ce19147335",
       "issuerId": "hnb",
       "merchant": "HNB Credit Cards New",
@@ -13564,6 +13840,27 @@
       "firstSeen": "2026-11-19"
     },
     {
+      "id": "hnb-57e5e67556",
+      "issuerId": "hnb",
+      "merchant": "ITC Ratnadipa",
+      "headline": "Premium Credit Card Offer - ITC Ratnadipa",
+      "category": "Other",
+      "sourceCategory": null,
+      "benefitType": "instalment",
+      "discountPercent": null,
+      "discountUpTo": false,
+      "credit": true,
+      "networks": [],
+      "cardScopeText": null,
+      "validFrom": null,
+      "validTo": "2026-12-30",
+      "validityText": "Valid Until 2026-12-30",
+      "validityConflict": false,
+      "sourceUrl": "https://hnb.lk/personal/promotions/card-promotion/card-offers",
+      "detailUrl": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
       "id": "hnb-cbc34d5f74",
       "issuerId": "hnb",
       "merchant": "Jade Restaurant",
@@ -13583,6 +13880,27 @@
       "sourceUrl": "https://hnb.lk/personal/promotions/card-promotion/card-offers",
       "detailUrl": null,
       "firstSeen": "2026-12-02"
+    },
+    {
+      "id": "hnb-030530430c",
+      "issuerId": "hnb",
+      "merchant": "James Taylor Tea Ceylon (Pvt) Ltd",
+      "headline": "15% off on selected items at James Taylor Tea Ceylon",
+      "category": "Other",
+      "sourceCategory": null,
+      "benefitType": "discount",
+      "discountPercent": 15.0,
+      "discountUpTo": false,
+      "credit": null,
+      "networks": [],
+      "cardScopeText": null,
+      "validFrom": "2026-12-01",
+      "validTo": "2026-12-31",
+      "validityText": "Valid From 2026-12-01 to 2026-12-31",
+      "validityConflict": false,
+      "sourceUrl": "https://hnb.lk/personal/promotions/card-promotion/card-offers",
+      "detailUrl": null,
+      "firstSeen": "2026-12-07"
     },
     {
       "id": "hnb-3ba27d9d05",
@@ -14465,6 +14783,27 @@
       "sourceUrl": "https://hnb.lk/personal/promotions/card-promotion/card-offers",
       "detailUrl": null,
       "firstSeen": "2026-12-02"
+    },
+    {
+      "id": "hnb-b40876d899",
+      "issuerId": "hnb",
+      "merchant": "kumarans clothing",
+      "headline": "Up to 65% off at Kumarans Clothing",
+      "category": "Shopping",
+      "sourceCategory": null,
+      "benefitType": "discount",
+      "discountPercent": 65.0,
+      "discountUpTo": true,
+      "credit": true,
+      "networks": [],
+      "cardScopeText": null,
+      "validFrom": "2026-12-20",
+      "validTo": "2026-12-31",
+      "validityText": "Valid from 2026-12-20 to 2026-12-31",
+      "validityConflict": false,
+      "sourceUrl": "https://hnb.lk/personal/promotions/card-promotion/card-offers",
+      "detailUrl": null,
+      "firstSeen": "2026-12-05"
     },
     {
       "id": "hnb-cd308cb410",
@@ -22615,6 +22954,27 @@
       "firstSeen": "2026-11-19"
     },
     {
+      "id": "hnb-e13376c3d5",
+      "issuerId": "hnb",
+      "merchant": "Swarnamahal Jewellers New",
+      "headline": "30% off on Labour Charge for 22K Yellow Gold Jewelleries + Up to 12 months 0% installments at Swarnamahal Jewellers",
+      "category": "Shopping",
+      "sourceCategory": null,
+      "benefitType": "discount",
+      "discountPercent": 30.0,
+      "discountUpTo": false,
+      "credit": true,
+      "networks": [],
+      "cardScopeText": null,
+      "validFrom": null,
+      "validTo": "2026-12-31",
+      "validityText": "Valid Until 2026-12-31",
+      "validityConflict": false,
+      "sourceUrl": "https://hnb.lk/personal/promotions/card-promotion/card-offers",
+      "detailUrl": null,
+      "firstSeen": "2026-12-07"
+    },
+    {
       "id": "hnb-0608e230d5",
       "issuerId": "hnb",
       "merchant": "Swarovski",
@@ -23978,6 +24338,27 @@
       "sourceUrl": "https://hnb.lk/personal/promotions/card-promotion/card-offers",
       "detailUrl": null,
       "firstSeen": "2026-11-19"
+    },
+    {
+      "id": "hnb-b45798042c",
+      "issuerId": "hnb",
+      "merchant": "thirtyteen thirtyone",
+      "headline": "25% off at Thirteen Thirtyone",
+      "category": "Other",
+      "sourceCategory": null,
+      "benefitType": "discount",
+      "discountPercent": 25.0,
+      "discountUpTo": false,
+      "credit": true,
+      "networks": [],
+      "cardScopeText": null,
+      "validFrom": "2026-12-26",
+      "validTo": "2026-12-29",
+      "validityText": "Valid from 2026-12-26 to 2026-12-29",
+      "validityConflict": false,
+      "sourceUrl": "https://hnb.lk/personal/promotions/card-promotion/card-offers",
+      "detailUrl": null,
+      "firstSeen": "2026-12-05"
     },
     {
       "id": "hnb-389b4f6ee5",
@@ -28408,27 +28789,6 @@
       "validityConflict": false,
       "sourceUrl": "https://www.lolcfinance.com/credit-card-offers/index.html",
       "detailUrl": "https://www.lolcfinance.com/credit-card-offers/index.html#tcGflock",
-      "firstSeen": "2026-11-19"
-    },
-    {
-      "id": "lolc-2500c444e0",
-      "issuerId": "lolc",
-      "merchant": "Grand Highway Resort",
-      "headline": "Up to 10% OFF at Grand Highway Resort",
-      "category": "Dining",
-      "sourceCategory": "dinning",
-      "benefitType": "discount",
-      "discountPercent": 10.0,
-      "discountUpTo": true,
-      "credit": true,
-      "networks": [],
-      "cardScopeText": null,
-      "validFrom": "2026-12-01",
-      "validTo": "2026-12-07",
-      "validityText": "1st - 7th December 2026",
-      "validityConflict": false,
-      "sourceUrl": "https://www.lolcfinance.com/credit-card-offers/index.html",
-      "detailUrl": "https://www.lolcfinance.com/credit-card-offers/index.html#tcGrandHighwayResort",
       "firstSeen": "2026-11-19"
     },
     {
@@ -37318,7 +37678,7 @@
       "cardScopeText": null,
       "validFrom": null,
       "validTo": "2026-12-10",
-      "validityText": "Valid on 14 & 15 November and 1, 9 & 10 December 2026",
+      "validityText": "Valid 1, 9 & 10 December 2026",
       "validityConflict": false,
       "sourceUrl": "https://nationstrust.com/promotions",
       "detailUrl": "https://nationstrust.com/promotions/up-to-20-savings-19",
@@ -40349,25 +40709,25 @@
       "firstSeen": "2026-11-19"
     },
     {
-      "id": "ntb-69cb76bd9a",
+      "id": "ntb-2b0bdbf22a",
       "issuerId": "ntb",
       "merchant": "Makeen Books",
-      "headline": "20% Savings",
+      "headline": "Up to 50% Savings",
       "category": "Other",
       "sourceCategory": "Other",
       "benefitType": "discount",
-      "discountPercent": 20.0,
-      "discountUpTo": false,
+      "discountPercent": 50.0,
+      "discountUpTo": true,
       "credit": null,
       "networks": [],
       "cardScopeText": null,
-      "validFrom": null,
+      "validFrom": "2026-12-14",
       "validTo": "2026-12-26",
-      "validityText": "Valid from 17 to 26 December 2026",
+      "validityText": "Valid from 12 to 14 December and 17 to 26 December 2026",
       "validityConflict": false,
       "sourceUrl": "https://nationstrust.com/promotions",
-      "detailUrl": "https://nationstrust.com/promotions/20-savings-59",
-      "firstSeen": "2026-11-19"
+      "detailUrl": "https://nationstrust.com/promotions/up-to-50-savings-7",
+      "firstSeen": "2026-12-07"
     },
     {
       "id": "ntb-55a7179934",
@@ -40683,6 +41043,27 @@
       "sourceUrl": "https://nationstrust.com/promotions",
       "detailUrl": "https://nationstrust.com/promotions/up-to-15-off-with-mastercard-credit-cards-1",
       "firstSeen": "2026-11-19"
+    },
+    {
+      "id": "ntb-1c02a3ce91",
+      "issuerId": "ntb",
+      "merchant": "ODEL",
+      "headline": "Up to 20% Savings",
+      "category": "Shopping",
+      "sourceCategory": "Clothing",
+      "benefitType": "discount",
+      "discountPercent": 20.0,
+      "discountUpTo": true,
+      "credit": null,
+      "networks": [],
+      "cardScopeText": null,
+      "validFrom": null,
+      "validTo": "2026-12-20",
+      "validityText": "Valid on 19 & 20 December 2026",
+      "validityConflict": false,
+      "sourceUrl": "https://nationstrust.com/promotions",
+      "detailUrl": "https://nationstrust.com/promotions/up-to-20-savings-27",
+      "firstSeen": "2026-12-07"
     },
     {
       "id": "ntb-30d4629cc2",
@@ -41609,25 +41990,25 @@
       "firstSeen": "2026-11-26"
     },
     {
-      "id": "ntb-64245b9324",
+      "id": "ntb-91e2ff523c",
       "issuerId": "ntb",
       "merchant": "Spring and Summer",
-      "headline": "20% Savings",
+      "headline": "Up to 15% Savings",
       "category": "Shopping",
       "sourceCategory": "Clothing",
       "benefitType": "discount",
-      "discountPercent": 20.0,
-      "discountUpTo": false,
+      "discountPercent": 15.0,
+      "discountUpTo": true,
       "credit": null,
       "networks": [],
       "cardScopeText": null,
-      "validFrom": "2026-11-08",
+      "validFrom": null,
       "validTo": "2026-12-10",
-      "validityText": "Valid from 06 to 08 November and on 09 & 10 December 2026",
+      "validityText": "Valid on 09 & 10 December 2026",
       "validityConflict": false,
       "sourceUrl": "https://nationstrust.com/promotions",
-      "detailUrl": "https://nationstrust.com/promotions/20-savings-36",
-      "firstSeen": "2026-11-19"
+      "detailUrl": "https://nationstrust.com/promotions/up-to-15-savings-19",
+      "firstSeen": "2026-12-07"
     },
     {
       "id": "ntb-02c26083fb",
@@ -42510,6 +42891,27 @@
       "sourceUrl": "https://nationstrust.com/promotions",
       "detailUrl": "https://nationstrust.com/promotions/up-to-20-savings-20",
       "firstSeen": "2026-11-19"
+    },
+    {
+      "id": "ntb-3c11e199fc",
+      "issuerId": "ntb",
+      "merchant": "Uber Eats",
+      "headline": "30% savings",
+      "category": "Shopping",
+      "sourceCategory": "Online",
+      "benefitType": "discount",
+      "discountPercent": 30.0,
+      "discountUpTo": false,
+      "credit": null,
+      "networks": [],
+      "cardScopeText": null,
+      "validFrom": null,
+      "validTo": "2026-12-20",
+      "validityText": "Valid till 20 December 2026",
+      "validityConflict": false,
+      "sourceUrl": "https://nationstrust.com/promotions",
+      "detailUrl": "https://nationstrust.com/promotions/30-savings-9",
+      "firstSeen": "2026-12-07"
     },
     {
       "id": "ntb-8eeadb2ba8",
@@ -46521,6 +46923,27 @@
       "sourceUrl": "https://www.peoplesbank.lk/promotion-category/leisure/?cardType=credit_card",
       "detailUrl": "https://www.peoplesbank.lk/promotion/rajarata-hotel-anuradhapura-40-off-credit/",
       "firstSeen": "2026-11-19"
+    },
+    {
+      "id": "peoples-2116f283fc",
+      "issuerId": "peoples",
+      "merchant": "Ravana Garden Sustainable Luxury Boutique Hotel",
+      "headline": "Ravana Garden Sustainable Luxury Boutique Hotel – Up to 40% – Credit. Booking Channels: Direct reservations via phone or email Stay Period: 07 Dec 2026 – 20 Dec 2026 ...See more",
+      "category": "Travel",
+      "sourceCategory": "leisure",
+      "benefitType": "discount",
+      "discountPercent": 40.0,
+      "discountUpTo": true,
+      "credit": true,
+      "networks": [],
+      "cardScopeText": null,
+      "validFrom": "2026-12-07",
+      "validTo": "2026-12-12",
+      "validityText": "From December 7, 2026 to December 12, 2026",
+      "validityConflict": false,
+      "sourceUrl": "https://www.peoplesbank.lk/promotion-category/leisure/?cardType=credit_card",
+      "detailUrl": "https://www.peoplesbank.lk/promotion/ravana-garden-sustainable-luxury-boutique-hotel-up-to-40-credit/",
+      "firstSeen": "2026-12-07"
     },
     {
       "id": "peoples-ac1ff6fd04",
