@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T03:40:31Z",
+  "generatedAt": "2026-12-11T18:29:41Z",
   "sources": [
     {
       "id": "hnb",
@@ -9,8 +9,8 @@
       "status": "ok",
       "offerCount": 1072,
       "endedSkipped": 2,
-      "checkedAt": "2026-12-11T03:40:31Z",
-      "lastSuccessAt": "2026-12-11T03:40:31Z",
+      "checkedAt": "2026-12-11T18:29:41Z",
+      "lastSuccessAt": "2026-12-11T18:29:41Z",
       "error": null
     },
     {
@@ -18,10 +18,10 @@
       "name": "NDB Bank",
       "url": "https://www.ndbbank.com/cards/card-offers",
       "status": "ok",
-      "offerCount": 194,
+      "offerCount": 197,
       "endedSkipped": 1,
-      "checkedAt": "2026-12-11T03:40:31Z",
-      "lastSuccessAt": "2026-12-11T03:40:31Z",
+      "checkedAt": "2026-12-11T18:29:41Z",
+      "lastSuccessAt": "2026-12-11T18:29:41Z",
       "error": null
     },
     {
@@ -29,10 +29,10 @@
       "name": "Nations Trust Bank",
       "url": "https://nationstrust.com/promotions",
       "status": "ok",
-      "offerCount": 332,
+      "offerCount": 335,
       "endedSkipped": 4,
-      "checkedAt": "2026-12-11T03:40:31Z",
-      "lastSuccessAt": "2026-12-11T03:40:31Z",
+      "checkedAt": "2026-12-11T18:29:41Z",
+      "lastSuccessAt": "2026-12-11T18:29:41Z",
       "error": null
     },
     {
@@ -42,8 +42,8 @@
       "status": "ok",
       "offerCount": 31,
       "endedSkipped": 0,
-      "checkedAt": "2026-12-11T03:40:31Z",
-      "lastSuccessAt": "2026-12-11T03:40:31Z",
+      "checkedAt": "2026-12-11T18:29:41Z",
+      "lastSuccessAt": "2026-12-11T18:29:41Z",
       "error": null
     },
     {
@@ -51,10 +51,10 @@
       "name": "LOLC Finance",
       "url": "https://www.lolcfinance.com/credit-card-offers/index.html",
       "status": "ok",
-      "offerCount": 272,
+      "offerCount": 274,
       "endedSkipped": 11,
-      "checkedAt": "2026-12-11T03:40:31Z",
-      "lastSuccessAt": "2026-12-11T03:40:31Z",
+      "checkedAt": "2026-12-11T18:29:41Z",
+      "lastSuccessAt": "2026-12-11T18:29:41Z",
       "error": null
     },
     {
@@ -64,8 +64,8 @@
       "status": "ok",
       "offerCount": 144,
       "endedSkipped": 8,
-      "checkedAt": "2026-12-11T03:40:31Z",
-      "lastSuccessAt": "2026-12-11T03:40:31Z",
+      "checkedAt": "2026-12-11T18:29:41Z",
+      "lastSuccessAt": "2026-12-11T18:29:41Z",
       "error": null
     },
     {
@@ -75,8 +75,8 @@
       "status": "ok",
       "offerCount": 232,
       "endedSkipped": 0,
-      "checkedAt": "2026-12-11T03:40:31Z",
-      "lastSuccessAt": "2026-12-11T03:40:31Z",
+      "checkedAt": "2026-12-11T18:29:41Z",
+      "lastSuccessAt": "2026-12-11T18:29:41Z",
       "error": null
     },
     {
@@ -86,8 +86,8 @@
       "status": "ok",
       "offerCount": 235,
       "endedSkipped": 0,
-      "checkedAt": "2026-12-11T03:40:31Z",
-      "lastSuccessAt": "2026-12-11T03:40:31Z",
+      "checkedAt": "2026-12-11T18:29:41Z",
+      "lastSuccessAt": "2026-12-11T18:29:41Z",
       "error": null
     }
   ],
@@ -22853,7 +22853,7 @@
     {
       "id": "hnb-0608e230d5",
       "issuerId": "hnb",
-      "merchant": "Swarovski",
+      "merchant": "swarovski - new",
       "headline": "20% off at Swarovski",
       "category": "Other",
       "sourceCategory": null,
@@ -23903,7 +23903,7 @@
     {
       "id": "hnb-49b0750be5",
       "issuerId": "hnb",
-      "merchant": "The Parfumerie",
+      "merchant": "The Parfumerie-New",
       "headline": "20% off at The Parfumerie",
       "category": "Other",
       "sourceCategory": null,
@@ -25707,6 +25707,27 @@
       "firstSeen": "2026-11-19"
     },
     {
+      "id": "hnb-a6965a9286",
+      "issuerId": "hnb",
+      "merchant": "Wasi.lk",
+      "headline": "Wasi Flash Offer! Get 20% off + up to 24 months 0% installments",
+      "category": "Other",
+      "sourceCategory": null,
+      "benefitType": "discount",
+      "discountPercent": 20.0,
+      "discountUpTo": false,
+      "credit": true,
+      "networks": [],
+      "cardScopeText": null,
+      "validFrom": null,
+      "validTo": "2026-12-28",
+      "validityText": "Valid On 2026-12-11 & 2026-12-28",
+      "validityConflict": false,
+      "sourceUrl": "https://hnb.lk/personal/promotions/card-promotion/card-offers",
+      "detailUrl": null,
+      "firstSeen": "2026-12-11"
+    },
+    {
       "id": "hnb-afae316819",
       "issuerId": "hnb",
       "merchant": "Wasi.lk",
@@ -25806,27 +25827,6 @@
       "validFrom": null,
       "validTo": "2026-12-31",
       "validityText": "Valid Until 2026-12-31",
-      "validityConflict": false,
-      "sourceUrl": "https://hnb.lk/personal/promotions/card-promotion/card-offers",
-      "detailUrl": null,
-      "firstSeen": "2026-11-19"
-    },
-    {
-      "id": "hnb-5f0748eb7d",
-      "issuerId": "hnb",
-      "merchant": "Wattura Resort & Spa New",
-      "headline": "35% off on FB & HB basis at Wattura Resort & Spa",
-      "category": "Travel",
-      "sourceCategory": null,
-      "benefitType": "discount",
-      "discountPercent": 35.0,
-      "discountUpTo": false,
-      "credit": true,
-      "networks": [],
-      "cardScopeText": null,
-      "validFrom": null,
-      "validTo": "2026-12-15",
-      "validityText": "Valid Until 2026-12-15",
       "validityConflict": false,
       "sourceUrl": "https://hnb.lk/personal/promotions/card-promotion/card-offers",
       "detailUrl": null,
@@ -27450,6 +27450,27 @@
       "firstSeen": "2026-11-19"
     },
     {
+      "id": "lolc-887971f37c",
+      "issuerId": "lolc",
+      "merchant": "Browns Deals",
+      "headline": "Up to 60% OFF+ 0% EMI at Browns Deals",
+      "category": "Shopping",
+      "sourceCategory": "lifestyle",
+      "benefitType": "discount",
+      "discountPercent": 60.0,
+      "discountUpTo": true,
+      "credit": true,
+      "networks": [],
+      "cardScopeText": null,
+      "validFrom": null,
+      "validTo": "2026-12-31",
+      "validityText": "Till 31 December 2026",
+      "validityConflict": false,
+      "sourceUrl": "https://www.lolcfinance.com/credit-card-offers/index.html",
+      "detailUrl": "https://www.lolcfinance.com/credit-card-offers/index.html#tcBrownsDeals",
+      "firstSeen": "2026-12-11"
+    },
+    {
       "id": "lolc-85030b4ee0",
       "issuerId": "lolc",
       "merchant": "Celcius Luxury Bedding",
@@ -27868,6 +27889,27 @@
       "sourceUrl": "https://www.lolcfinance.com/credit-card-offers/index.html",
       "detailUrl": "https://www.lolcfinance.com/credit-card-offers/index.html#tcDANUSHKACELLULAR",
       "firstSeen": "2026-11-19"
+    },
+    {
+      "id": "lolc-9cc45188f4",
+      "issuerId": "lolc",
+      "merchant": "DARAZ",
+      "headline": "12% OFF at Daraz",
+      "category": "Shopping",
+      "sourceCategory": "lifestyle",
+      "benefitType": "discount",
+      "discountPercent": 12.0,
+      "discountUpTo": false,
+      "credit": true,
+      "networks": [],
+      "cardScopeText": null,
+      "validFrom": "2026-12-11",
+      "validTo": "2026-12-20",
+      "validityText": "11th December (8.00 PM) to 20th December 2026",
+      "validityConflict": false,
+      "sourceUrl": "https://www.lolcfinance.com/credit-card-offers/index.html",
+      "detailUrl": "https://www.lolcfinance.com/credit-card-offers/index.html#tcDaraz",
+      "firstSeen": "2026-12-11"
     },
     {
       "id": "lolc-645f6cb001",
@@ -33939,6 +33981,27 @@
       "firstSeen": "2026-11-27"
     },
     {
+      "id": "ndb-1f3a2a7198",
+      "issuerId": "ndb",
+      "merchant": "JIA MODA",
+      "headline": "15% Savings on Credit & Debit cards",
+      "category": "Other",
+      "sourceCategory": null,
+      "benefitType": "discount",
+      "discountPercent": 15.0,
+      "discountUpTo": false,
+      "credit": true,
+      "networks": [],
+      "cardScopeText": "Credit & Debit Cards",
+      "validFrom": null,
+      "validTo": null,
+      "validityText": null,
+      "validityConflict": false,
+      "sourceUrl": "https://www.ndbbank.com/cards/card-offers",
+      "detailUrl": "https://www.ndbbank.com/cards/card-offers/offer-details/10648",
+      "firstSeen": "2026-12-11"
+    },
+    {
       "id": "ndb-7779693b8b",
       "issuerId": "ndb",
       "merchant": "Joes Resort - Unawatuna",
@@ -34947,6 +35010,27 @@
       "firstSeen": "2026-12-10"
     },
     {
+      "id": "ndb-1c99a7c63f",
+      "issuerId": "ndb",
+      "merchant": "Samanmal",
+      "headline": "20% Savings Credit & 10% Savings on Debit cards",
+      "category": "Other",
+      "sourceCategory": null,
+      "benefitType": "discount",
+      "discountPercent": 20.0,
+      "discountUpTo": false,
+      "credit": true,
+      "networks": [],
+      "cardScopeText": "Credit & Debit Cards",
+      "validFrom": null,
+      "validTo": null,
+      "validityText": null,
+      "validityConflict": false,
+      "sourceUrl": "https://www.ndbbank.com/cards/card-offers",
+      "detailUrl": "https://www.ndbbank.com/cards/card-offers/offer-details/182",
+      "firstSeen": "2026-12-11"
+    },
+    {
       "id": "ndb-ba8a3e4bdb",
       "issuerId": "ndb",
       "merchant": "Samsonite",
@@ -35365,6 +35449,27 @@
       "sourceUrl": "https://www.ndbbank.com/cards/card-offers",
       "detailUrl": "https://www.ndbbank.com/cards/card-offers/offer-details/224",
       "firstSeen": "2026-12-08"
+    },
+    {
+      "id": "ndb-3a0274fcd5",
+      "issuerId": "ndb",
+      "merchant": "Srilankan Airlines",
+      "headline": "Up to 36 months 0% Installment plans",
+      "category": "Travel",
+      "sourceCategory": null,
+      "benefitType": "instalment",
+      "discountPercent": null,
+      "discountUpTo": false,
+      "credit": true,
+      "networks": [],
+      "cardScopeText": "Platinum, Signature and Infinite Credit cards",
+      "validFrom": null,
+      "validTo": "2026-12-31",
+      "validityText": "Until 31st December 2026",
+      "validityConflict": false,
+      "sourceUrl": "https://www.ndbbank.com/cards/card-offers",
+      "detailUrl": "https://www.ndbbank.com/cards/card-offers/offer-details/239",
+      "firstSeen": "2026-12-11"
     },
     {
       "id": "ndb-727e3b35e2",
@@ -37916,6 +38021,27 @@
       "sourceUrl": "https://nationstrust.com/promotions",
       "detailUrl": "https://nationstrust.com/promotions/up-to-20-savings-21",
       "firstSeen": "2026-11-19"
+    },
+    {
+      "id": "ntb-f12d9e9ee3",
+      "issuerId": "ntb",
+      "merchant": "Daraz",
+      "headline": "Special Savings",
+      "category": "Shopping",
+      "sourceCategory": "Online",
+      "benefitType": "other",
+      "discountPercent": null,
+      "discountUpTo": false,
+      "credit": null,
+      "networks": [],
+      "cardScopeText": null,
+      "validFrom": null,
+      "validTo": "2026-12-20",
+      "validityText": "Valid from 11 to 20 December 2026",
+      "validityConflict": false,
+      "sourceUrl": "https://nationstrust.com/promotions",
+      "detailUrl": "https://nationstrust.com/promotions/special-savings-4",
+      "firstSeen": "2026-12-11"
     },
     {
       "id": "ntb-5bcf9a84f6",
@@ -40543,6 +40669,27 @@
       "firstSeen": "2026-11-19"
     },
     {
+      "id": "ntb-73f54c2562",
+      "issuerId": "ntb",
+      "merchant": "KOKO",
+      "headline": "5% Savings",
+      "category": "Shopping",
+      "sourceCategory": "Online",
+      "benefitType": "discount",
+      "discountPercent": 5.0,
+      "discountUpTo": false,
+      "credit": null,
+      "networks": [],
+      "cardScopeText": null,
+      "validFrom": null,
+      "validTo": "2026-12-31",
+      "validityText": "Till 31 December 2026",
+      "validityConflict": false,
+      "sourceUrl": "https://nationstrust.com/promotions",
+      "detailUrl": "https://nationstrust.com/promotions/5-savings",
+      "firstSeen": "2026-12-11"
+    },
+    {
       "id": "ntb-616fdbf02e",
       "issuerId": "ntb",
       "merchant": "Kusum Tyres",
@@ -40961,6 +41108,27 @@
       "sourceUrl": "https://nationstrust.com/promotions",
       "detailUrl": "https://nationstrust.com/promotions/up-to-55-savings-1",
       "firstSeen": "2026-12-10"
+    },
+    {
+      "id": "ntb-1f76ad8c3b",
+      "issuerId": "ntb",
+      "merchant": "Mintpay",
+      "headline": "Special savings",
+      "category": "Shopping",
+      "sourceCategory": "Online",
+      "benefitType": "other",
+      "discountPercent": null,
+      "discountUpTo": false,
+      "credit": null,
+      "networks": [],
+      "cardScopeText": null,
+      "validFrom": null,
+      "validTo": "2026-12-24",
+      "validityText": "Valid from 12 to 24 December 2026",
+      "validityConflict": false,
+      "sourceUrl": "https://nationstrust.com/promotions",
+      "detailUrl": "https://nationstrust.com/promotions/special-savings-9",
+      "firstSeen": "2026-12-11"
     },
     {
       "id": "ntb-e12941a89f",
