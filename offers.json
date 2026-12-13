@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T02:07:34Z",
+  "generatedAt": "2026-12-13T16:22:49Z",
   "sources": [
     {
       "id": "hnb",
@@ -9,8 +9,8 @@
       "status": "ok",
       "offerCount": 1051,
       "endedSkipped": 2,
-      "checkedAt": "2026-12-13T02:07:34Z",
-      "lastSuccessAt": "2026-12-13T02:07:34Z",
+      "checkedAt": "2026-12-13T16:22:49Z",
+      "lastSuccessAt": "2026-12-13T16:22:49Z",
       "error": null
     },
     {
@@ -20,8 +20,8 @@
       "status": "ok",
       "offerCount": 177,
       "endedSkipped": 1,
-      "checkedAt": "2026-12-13T02:07:34Z",
-      "lastSuccessAt": "2026-12-13T02:07:34Z",
+      "checkedAt": "2026-12-13T16:22:49Z",
+      "lastSuccessAt": "2026-12-13T16:22:49Z",
       "error": null
     },
     {
@@ -31,8 +31,8 @@
       "status": "ok",
       "offerCount": 331,
       "endedSkipped": 5,
-      "checkedAt": "2026-12-13T02:07:34Z",
-      "lastSuccessAt": "2026-12-13T02:07:34Z",
+      "checkedAt": "2026-12-13T16:22:49Z",
+      "lastSuccessAt": "2026-12-13T16:22:49Z",
       "error": null
     },
     {
@@ -42,8 +42,8 @@
       "status": "ok",
       "offerCount": 30,
       "endedSkipped": 0,
-      "checkedAt": "2026-12-13T02:07:34Z",
-      "lastSuccessAt": "2026-12-13T02:07:34Z",
+      "checkedAt": "2026-12-13T16:22:49Z",
+      "lastSuccessAt": "2026-12-13T16:22:49Z",
       "error": null
     },
     {
@@ -53,8 +53,8 @@
       "status": "ok",
       "offerCount": 264,
       "endedSkipped": 21,
-      "checkedAt": "2026-12-13T02:07:34Z",
-      "lastSuccessAt": "2026-12-13T02:07:34Z",
+      "checkedAt": "2026-12-13T16:22:49Z",
+      "lastSuccessAt": "2026-12-13T16:22:49Z",
       "error": null
     },
     {
@@ -64,8 +64,8 @@
       "status": "ok",
       "offerCount": 144,
       "endedSkipped": 8,
-      "checkedAt": "2026-12-13T02:07:34Z",
-      "lastSuccessAt": "2026-12-13T02:07:34Z",
+      "checkedAt": "2026-12-13T16:22:49Z",
+      "lastSuccessAt": "2026-12-13T16:22:49Z",
       "error": null
     },
     {
@@ -74,8 +74,8 @@
       "url": "https://www.seylan.lk/Promotions",
       "status": "failed",
       "offerCount": 232,
-      "endedSkipped": 5,
-      "checkedAt": "2026-12-13T02:07:34Z",
+      "endedSkipped": 0,
+      "checkedAt": "2026-12-13T16:22:49Z",
       "lastSuccessAt": "2026-12-12T03:32:00Z",
       "error": "robots.txt answered 202"
     },
@@ -86,8 +86,8 @@
       "status": "ok",
       "offerCount": 223,
       "endedSkipped": 0,
-      "checkedAt": "2026-12-13T02:07:34Z",
-      "lastSuccessAt": "2026-12-13T02:07:34Z",
+      "checkedAt": "2026-12-13T16:22:49Z",
+      "lastSuccessAt": "2026-12-13T16:22:49Z",
       "error": null
     }
   ],
