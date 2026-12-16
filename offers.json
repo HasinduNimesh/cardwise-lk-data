@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T04:48:07Z",
+  "generatedAt": "2026-12-16T13:38:21Z",
   "sources": [
     {
       "id": "hnb",
@@ -9,8 +9,8 @@
       "status": "ok",
       "offerCount": 1014,
       "endedSkipped": 2,
-      "checkedAt": "2026-12-16T04:48:07Z",
-      "lastSuccessAt": "2026-12-16T04:48:07Z",
+      "checkedAt": "2026-12-16T13:38:21Z",
+      "lastSuccessAt": "2026-12-16T13:38:21Z",
       "error": null
     },
     {
@@ -20,8 +20,8 @@
       "status": "ok",
       "offerCount": 179,
       "endedSkipped": 1,
-      "checkedAt": "2026-12-16T04:48:07Z",
-      "lastSuccessAt": "2026-12-16T04:48:07Z",
+      "checkedAt": "2026-12-16T13:38:21Z",
+      "lastSuccessAt": "2026-12-16T13:38:21Z",
       "error": null
     },
     {
@@ -29,10 +29,10 @@
       "name": "Nations Trust Bank",
       "url": "https://nationstrust.com/promotions",
       "status": "ok",
-      "offerCount": 308,
+      "offerCount": 309,
       "endedSkipped": 5,
-      "checkedAt": "2026-12-16T04:48:07Z",
-      "lastSuccessAt": "2026-12-16T04:48:07Z",
+      "checkedAt": "2026-12-16T13:38:21Z",
+      "lastSuccessAt": "2026-12-16T13:38:21Z",
       "error": null
     },
     {
@@ -42,8 +42,8 @@
       "status": "ok",
       "offerCount": 26,
       "endedSkipped": 0,
-      "checkedAt": "2026-12-16T04:48:07Z",
-      "lastSuccessAt": "2026-12-16T04:48:07Z",
+      "checkedAt": "2026-12-16T13:38:21Z",
+      "lastSuccessAt": "2026-12-16T13:38:21Z",
       "error": null
     },
     {
@@ -53,20 +53,20 @@
       "status": "ok",
       "offerCount": 256,
       "endedSkipped": 5,
-      "checkedAt": "2026-12-16T04:48:07Z",
-      "lastSuccessAt": "2026-12-16T04:48:07Z",
+      "checkedAt": "2026-12-16T13:38:21Z",
+      "lastSuccessAt": "2026-12-16T13:38:21Z",
       "error": null
     },
     {
       "id": "dfcc",
       "name": "DFCC Bank",
       "url": "https://www.dfcc.lk/cards/visa-offers",
-      "status": "blocked",
+      "status": "ok",
       "offerCount": 144,
-      "endedSkipped": 0,
-      "checkedAt": "2026-12-16T04:48:07Z",
-      "lastSuccessAt": "2026-12-15T21:57:00Z",
-      "error": "robots.txt does not allow https://www.dfcc.lk/cards/visa-offers"
+      "endedSkipped": 8,
+      "checkedAt": "2026-12-16T13:38:21Z",
+      "lastSuccessAt": "2026-12-16T13:38:21Z",
+      "error": null
     },
     {
       "id": "seylan",
@@ -75,7 +75,7 @@
       "status": "failed",
       "offerCount": 223,
       "endedSkipped": 0,
-      "checkedAt": "2026-12-16T04:48:07Z",
+      "checkedAt": "2026-12-16T13:38:21Z",
       "lastSuccessAt": "2026-12-12T03:32:00Z",
       "error": "robots.txt answered 202"
     },
@@ -86,7 +86,7 @@
       "status": "blocked",
       "offerCount": 207,
       "endedSkipped": 0,
-      "checkedAt": "2026-12-16T04:48:07Z",
+      "checkedAt": "2026-12-16T13:38:21Z",
       "lastSuccessAt": "2026-12-14T02:02:41Z",
       "error": "robots.txt does not allow https://www.peoplesbank.lk/promotion-category/restaurants/?cardType=credit_card"
     }
@@ -13296,6 +13296,27 @@
       "firstSeen": "2026-12-02"
     },
     {
+      "id": "hnb-d4145ccf06",
+      "issuerId": "hnb",
+      "merchant": "Jetwing Hotels",
+      "headline": "25% off on BB, HB & FB at selected Jetwing Hotels",
+      "category": "Travel",
+      "sourceCategory": null,
+      "benefitType": "discount",
+      "discountPercent": 25.0,
+      "discountUpTo": false,
+      "credit": true,
+      "networks": [],
+      "cardScopeText": null,
+      "validFrom": "2026-12-15",
+      "validTo": "2027-02-28",
+      "validityText": "Valid From 2026-12-15 to 2027-02-28",
+      "validityConflict": false,
+      "sourceUrl": "https://hnb.lk/personal/promotions/card-promotion/card-offers",
+      "detailUrl": null,
+      "firstSeen": "2026-12-16"
+    },
+    {
       "id": "hnb-d7b9e40e03",
       "issuerId": "hnb",
       "merchant": "Jetwing Journeys (Pvt) Ltd - Jetwing Travels",
@@ -22534,27 +22555,6 @@
       "sourceUrl": "https://hnb.lk/personal/promotions/card-promotion/card-offers",
       "detailUrl": null,
       "firstSeen": "2026-11-19"
-    },
-    {
-      "id": "hnb-0d3fa981f2",
-      "issuerId": "hnb",
-      "merchant": "The Factory Hub",
-      "headline": "30% off at The Factory Hub",
-      "category": "Other",
-      "sourceCategory": null,
-      "benefitType": "discount",
-      "discountPercent": 30.0,
-      "discountUpTo": false,
-      "credit": true,
-      "networks": [],
-      "cardScopeText": null,
-      "validFrom": "2026-12-18",
-      "validTo": "2026-12-20",
-      "validityText": "Valid from 2026-12-18 to 2026-12-20",
-      "validityConflict": false,
-      "sourceUrl": "https://hnb.lk/personal/promotions/card-promotion/card-offers",
-      "detailUrl": null,
-      "firstSeen": "2026-12-02"
     },
     {
       "id": "hnb-77af523e54",
@@ -35291,6 +35291,27 @@
       "sourceUrl": "https://nationstrust.com/promotions",
       "detailUrl": "https://nationstrust.com/promotions/25-savings-8",
       "firstSeen": "2026-11-19"
+    },
+    {
+      "id": "ntb-29a961df87",
+      "issuerId": "ntb",
+      "merchant": "Cargills Online",
+      "headline": "15% savings",
+      "category": "Groceries",
+      "sourceCategory": "Supermarket",
+      "benefitType": "discount",
+      "discountPercent": 15.0,
+      "discountUpTo": false,
+      "credit": null,
+      "networks": [],
+      "cardScopeText": null,
+      "validFrom": null,
+      "validTo": "2026-12-20",
+      "validityText": "Valid till 20th December 2026",
+      "validityConflict": false,
+      "sourceUrl": "https://nationstrust.com/promotions",
+      "detailUrl": "https://nationstrust.com/promotions/15-savings-42",
+      "firstSeen": "2026-12-16"
     },
     {
       "id": "ntb-c8a8808fed",
