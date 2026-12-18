@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T08:35:51Z",
+  "generatedAt": "2026-12-18T16:24:19Z",
   "sources": [
     {
       "id": "hnb",
       "name": "HNB",
       "url": "https://hnb.lk/personal/promotions/card-promotion/card-offers",
       "status": "ok",
-      "offerCount": 1016,
+      "offerCount": 1020,
       "endedSkipped": 2,
-      "checkedAt": "2026-12-18T08:35:51Z",
-      "lastSuccessAt": "2026-12-18T08:35:51Z",
+      "checkedAt": "2026-12-18T16:24:19Z",
+      "lastSuccessAt": "2026-12-18T16:24:19Z",
       "error": null
     },
     {
@@ -20,8 +20,8 @@
       "status": "ok",
       "offerCount": 172,
       "endedSkipped": 1,
-      "checkedAt": "2026-12-18T08:35:51Z",
-      "lastSuccessAt": "2026-12-18T08:35:51Z",
+      "checkedAt": "2026-12-18T16:24:19Z",
+      "lastSuccessAt": "2026-12-18T16:24:19Z",
       "error": null
     },
     {
@@ -31,8 +31,8 @@
       "status": "ok",
       "offerCount": 309,
       "endedSkipped": 5,
-      "checkedAt": "2026-12-18T08:35:51Z",
-      "lastSuccessAt": "2026-12-18T08:35:51Z",
+      "checkedAt": "2026-12-18T16:24:19Z",
+      "lastSuccessAt": "2026-12-18T16:24:19Z",
       "error": null
     },
     {
@@ -42,8 +42,8 @@
       "status": "ok",
       "offerCount": 26,
       "endedSkipped": 0,
-      "checkedAt": "2026-12-18T08:35:51Z",
-      "lastSuccessAt": "2026-12-18T08:35:51Z",
+      "checkedAt": "2026-12-18T16:24:19Z",
+      "lastSuccessAt": "2026-12-18T16:24:19Z",
       "error": null
     },
     {
@@ -53,8 +53,8 @@
       "status": "ok",
       "offerCount": 251,
       "endedSkipped": 10,
-      "checkedAt": "2026-12-18T08:35:51Z",
-      "lastSuccessAt": "2026-12-18T08:35:51Z",
+      "checkedAt": "2026-12-18T16:24:19Z",
+      "lastSuccessAt": "2026-12-18T16:24:19Z",
       "error": null
     },
     {
@@ -64,7 +64,7 @@
       "status": "blocked",
       "offerCount": 144,
       "endedSkipped": 0,
-      "checkedAt": "2026-12-18T08:35:51Z",
+      "checkedAt": "2026-12-18T16:24:19Z",
       "lastSuccessAt": "2026-12-16T13:38:21Z",
       "error": "robots.txt does not allow https://www.dfcc.lk/cards/visa-offers"
     },
@@ -74,8 +74,8 @@
       "url": "https://www.seylan.lk/Promotions",
       "status": "failed",
       "offerCount": 221,
-      "endedSkipped": 2,
-      "checkedAt": "2026-12-18T08:35:51Z",
+      "endedSkipped": 0,
+      "checkedAt": "2026-12-18T16:24:19Z",
       "lastSuccessAt": "2026-12-12T03:32:00Z",
       "error": "robots.txt answered 202"
     },
@@ -85,8 +85,8 @@
       "url": "https://www.peoplesbank.lk/promotion-category/restaurants/?cardType=credit_card",
       "status": "blocked",
       "offerCount": 203,
-      "endedSkipped": 2,
-      "checkedAt": "2026-12-18T08:35:51Z",
+      "endedSkipped": 0,
+      "checkedAt": "2026-12-18T16:24:19Z",
       "lastSuccessAt": "2026-12-14T02:02:41Z",
       "error": "robots.txt does not allow https://www.peoplesbank.lk/promotion-category/restaurants/?cardType=credit_card"
     }
@@ -5004,11 +5004,11 @@
       "id": "hnb-0526ef48e0",
       "issuerId": "hnb",
       "merchant": "ANANTARA KALUTARA RESORT",
-      "headline": "Special discount (from rack rates) on Half Board basis",
+      "headline": "15% off on (from rack rates) on HB basis at Anantara Kalutara Resort",
       "category": "Travel",
       "sourceCategory": null,
-      "benefitType": "other",
-      "discountPercent": null,
+      "benefitType": "discount",
+      "discountPercent": 15.0,
       "discountUpTo": false,
       "credit": true,
       "networks": [],
@@ -9012,6 +9012,27 @@
       "firstSeen": "2026-11-19"
     },
     {
+      "id": "hnb-b62c662cf9",
+      "issuerId": "hnb",
+      "merchant": "Devy Salon",
+      "headline": "10% off on selected services & packages at Devy Salon",
+      "category": "Health & Wellness",
+      "sourceCategory": null,
+      "benefitType": "discount",
+      "discountPercent": 10.0,
+      "discountUpTo": false,
+      "credit": null,
+      "networks": [],
+      "cardScopeText": null,
+      "validFrom": "2026-12-21",
+      "validTo": "2027-01-03",
+      "validityText": "Valid From 2026-12-21 to 2027-01-03",
+      "validityConflict": false,
+      "sourceUrl": "https://hnb.lk/personal/promotions/card-promotion/card-offers",
+      "detailUrl": null,
+      "firstSeen": "2026-12-18"
+    },
+    {
       "id": "hnb-53d2ec1b66",
       "issuerId": "hnb",
       "merchant": "DHL",
@@ -11509,6 +11530,48 @@
       "sourceUrl": "https://hnb.lk/personal/promotions/card-promotion/card-offers",
       "detailUrl": null,
       "firstSeen": "2026-11-19"
+    },
+    {
+      "id": "hnb-5f7a14b2d1",
+      "issuerId": "hnb",
+      "merchant": "Green EV",
+      "headline": "20% bonus on every top-up made through the Green EV App",
+      "category": "Other",
+      "sourceCategory": null,
+      "benefitType": "discount",
+      "discountPercent": 20.0,
+      "discountUpTo": false,
+      "credit": null,
+      "networks": [],
+      "cardScopeText": null,
+      "validFrom": null,
+      "validTo": "2026-12-31",
+      "validityText": "Valid Until 2026-12-31",
+      "validityConflict": false,
+      "sourceUrl": "https://hnb.lk/personal/promotions/card-promotion/card-offers",
+      "detailUrl": null,
+      "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "hnb-b4da592b96",
+      "issuerId": "hnb",
+      "merchant": "Green EV",
+      "headline": "Additional 20% bonus on every top-up via GreenEV app",
+      "category": "Other",
+      "sourceCategory": null,
+      "benefitType": "discount",
+      "discountPercent": 20.0,
+      "discountUpTo": false,
+      "credit": true,
+      "networks": [],
+      "cardScopeText": null,
+      "validFrom": null,
+      "validTo": "2026-12-31",
+      "validityText": "Valid Until 2026-12-31",
+      "validityConflict": false,
+      "sourceUrl": "https://hnb.lk/personal/promotions/card-promotion/card-offers",
+      "detailUrl": null,
+      "firstSeen": "2026-12-18"
     },
     {
       "id": "hnb-d68686317f",
@@ -15373,6 +15436,27 @@
       "sourceUrl": "https://hnb.lk/personal/promotions/card-promotion/card-offers",
       "detailUrl": null,
       "firstSeen": "2026-12-17"
+    },
+    {
+      "id": "hnb-1683e1014d",
+      "issuerId": "hnb",
+      "merchant": "Mark 77",
+      "headline": "7.5% off at Mark 77",
+      "category": "Other",
+      "sourceCategory": null,
+      "benefitType": "discount",
+      "discountPercent": 7.5,
+      "discountUpTo": false,
+      "credit": null,
+      "networks": [],
+      "cardScopeText": null,
+      "validFrom": null,
+      "validTo": "2026-12-31",
+      "validityText": "Valid From (Only on Saturday, Sunday & Monday) 2026-12-12 to 2026-12-31",
+      "validityConflict": false,
+      "sourceUrl": "https://hnb.lk/personal/promotions/card-promotion/card-offers",
+      "detailUrl": null,
+      "firstSeen": "2026-12-18"
     },
     {
       "id": "hnb-5bbd5046c9",
