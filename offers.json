@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T09:49:36Z",
+  "generatedAt": "2026-12-29T18:10:40Z",
   "sources": [
     {
       "id": "hnb",
@@ -9,8 +9,8 @@
       "status": "ok",
       "offerCount": 889,
       "endedSkipped": 5,
-      "checkedAt": "2026-12-29T09:49:36Z",
-      "lastSuccessAt": "2026-12-29T09:49:36Z",
+      "checkedAt": "2026-12-29T18:10:40Z",
+      "lastSuccessAt": "2026-12-29T18:10:40Z",
       "error": null
     },
     {
@@ -18,10 +18,10 @@
       "name": "NDB Bank",
       "url": "https://www.ndbbank.com/cards/card-offers",
       "status": "ok",
-      "offerCount": 136,
+      "offerCount": 137,
       "endedSkipped": 1,
-      "checkedAt": "2026-12-29T09:49:36Z",
-      "lastSuccessAt": "2026-12-29T09:49:36Z",
+      "checkedAt": "2026-12-29T18:10:40Z",
+      "lastSuccessAt": "2026-12-29T18:10:40Z",
       "error": null
     },
     {
@@ -29,10 +29,10 @@
       "name": "Nations Trust Bank",
       "url": "https://nationstrust.com/promotions",
       "status": "ok",
-      "offerCount": 218,
+      "offerCount": 220,
       "endedSkipped": 4,
-      "checkedAt": "2026-12-29T09:49:36Z",
-      "lastSuccessAt": "2026-12-29T09:49:36Z",
+      "checkedAt": "2026-12-29T18:10:40Z",
+      "lastSuccessAt": "2026-12-29T18:10:40Z",
       "error": null
     },
     {
@@ -42,8 +42,8 @@
       "status": "ok",
       "offerCount": 26,
       "endedSkipped": 0,
-      "checkedAt": "2026-12-29T09:49:36Z",
-      "lastSuccessAt": "2026-12-29T09:49:36Z",
+      "checkedAt": "2026-12-29T18:10:40Z",
+      "lastSuccessAt": "2026-12-29T18:10:40Z",
       "error": null
     },
     {
@@ -53,8 +53,8 @@
       "status": "ok",
       "offerCount": 158,
       "endedSkipped": 0,
-      "checkedAt": "2026-12-29T09:49:36Z",
-      "lastSuccessAt": "2026-12-29T09:49:36Z",
+      "checkedAt": "2026-12-29T18:10:40Z",
+      "lastSuccessAt": "2026-12-29T18:10:40Z",
       "error": null
     },
     {
@@ -64,8 +64,8 @@
       "status": "ok",
       "offerCount": 130,
       "endedSkipped": 1,
-      "checkedAt": "2026-12-29T09:49:36Z",
-      "lastSuccessAt": "2026-12-29T09:49:36Z",
+      "checkedAt": "2026-12-29T18:10:40Z",
+      "lastSuccessAt": "2026-12-29T18:10:40Z",
       "error": null
     },
     {
@@ -75,7 +75,7 @@
       "status": "failed",
       "offerCount": 203,
       "endedSkipped": 0,
-      "checkedAt": "2026-12-29T09:49:36Z",
+      "checkedAt": "2026-12-29T18:10:40Z",
       "lastSuccessAt": "2026-12-12T03:32:00Z",
       "error": "robots.txt answered 202"
     },
@@ -83,12 +83,12 @@
       "id": "peoples",
       "name": "People’s Bank",
       "url": "https://www.peoplesbank.lk/promotion-category/restaurants/?cardType=credit_card",
-      "status": "ok",
+      "status": "failed",
       "offerCount": 143,
       "endedSkipped": 0,
-      "checkedAt": "2026-12-29T09:49:36Z",
+      "checkedAt": "2026-12-29T18:10:40Z",
       "lastSuccessAt": "2026-12-29T09:49:36Z",
-      "error": null
+      "error": "robots.txt unreachable: HTTPSConnectionPool(host='www.peoplesbank.lk', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.peoplesbank.lk', port=443) at 0x7f0d828713d0>, 'Connection to www.peoplesbank.lk timed out. (connect timeout=60.0)'))"
     }
   ],
   "offers": [
@@ -16493,9 +16493,9 @@
       "credit": true,
       "networks": [],
       "cardScopeText": null,
-      "validFrom": null,
-      "validTo": "2026-12-30",
-      "validityText": "Valid Until 2026-12-30",
+      "validFrom": "2027-01-01",
+      "validTo": "2027-01-31",
+      "validityText": "Valid From 2027-01-01 to 2027-01-31",
       "validityConflict": false,
       "sourceUrl": "https://hnb.lk/personal/promotions/card-promotion/card-offers",
       "detailUrl": null,
@@ -27569,6 +27569,27 @@
       "firstSeen": "2026-12-10"
     },
     {
+      "id": "ndb-63af6511eb",
+      "issuerId": "ndb",
+      "merchant": "Special IPP Promotions",
+      "headline": "25 months 0% Installment Plan Offer",
+      "category": "Other",
+      "sourceCategory": null,
+      "benefitType": "instalment",
+      "discountPercent": null,
+      "discountUpTo": false,
+      "credit": true,
+      "networks": [],
+      "cardScopeText": "Platinum , Signature and Infinite Credit cards",
+      "validFrom": null,
+      "validTo": null,
+      "validityText": null,
+      "validityConflict": false,
+      "sourceUrl": "https://www.ndbbank.com/cards/card-offers",
+      "detailUrl": "https://www.ndbbank.com/cards/card-offers/offer-details/76",
+      "firstSeen": "2026-12-29"
+    },
+    {
       "id": "ndb-733954bdfd",
       "issuerId": "ndb",
       "merchant": "Special IPP Promotions",
@@ -27603,8 +27624,8 @@
       "networks": [],
       "cardScopeText": "Credit Cards",
       "validFrom": null,
-      "validTo": "2026-12-31",
-      "validityText": "Until 31st December 2026",
+      "validTo": "2027-01-31",
+      "validityText": "Until 31st January 2027",
       "validityConflict": false,
       "sourceUrl": "https://www.ndbbank.com/cards/card-offers",
       "detailUrl": "https://www.ndbbank.com/cards/card-offers/offer-details/25",
@@ -28774,6 +28795,27 @@
       "sourceUrl": "https://nationstrust.com/promotions",
       "detailUrl": "https://nationstrust.com/promotions/20-savings-52",
       "firstSeen": "2026-11-19"
+    },
+    {
+      "id": "ntb-cca918ba14",
+      "issuerId": "ntb",
+      "merchant": "Arika Villa Dambulla",
+      "headline": "15% Savings",
+      "category": "Travel",
+      "sourceCategory": "Hotels & Resorts",
+      "benefitType": "discount",
+      "discountPercent": 15.0,
+      "discountUpTo": false,
+      "credit": null,
+      "networks": [],
+      "cardScopeText": null,
+      "validFrom": null,
+      "validTo": "2027-04-30",
+      "validityText": "Valid till 30 April 2027",
+      "validityConflict": false,
+      "sourceUrl": "https://nationstrust.com/promotions",
+      "detailUrl": "https://nationstrust.com/promotions/15-savings-47",
+      "firstSeen": "2026-12-29"
     },
     {
       "id": "ntb-fb37196a99",
@@ -33058,6 +33100,27 @@
       "sourceUrl": "https://nationstrust.com/promotions",
       "detailUrl": "https://nationstrust.com/promotions/up-to-30-savings",
       "firstSeen": "2026-12-16"
+    },
+    {
+      "id": "ntb-a87ba083a4",
+      "issuerId": "ntb",
+      "merchant": "Windy Hills Glamping",
+      "headline": "15% Savings",
+      "category": "Travel",
+      "sourceCategory": "Hotels & Resorts",
+      "benefitType": "discount",
+      "discountPercent": 15.0,
+      "discountUpTo": false,
+      "credit": null,
+      "networks": [],
+      "cardScopeText": null,
+      "validFrom": null,
+      "validTo": "2027-03-31",
+      "validityText": "Valid till 31 March 2027",
+      "validityConflict": false,
+      "sourceUrl": "https://nationstrust.com/promotions",
+      "detailUrl": "https://nationstrust.com/promotions/15-savings-46",
+      "firstSeen": "2026-12-29"
     },
     {
       "id": "peoples-cde32eef98",
